@@ -1,6 +1,6 @@
 The CMS for the EKS website can be found at <https://evesedgwick.net/admin>.
 
-Please find instructions below for edition each type of content on the website
+Please find instructions below for editing each type of content on the website:
 
 - [Work](#artwork-and-images)
   - [Artworks](#creating-an-artwork)
